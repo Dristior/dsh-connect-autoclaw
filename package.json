@@ -1,0 +1,65 @@
+{
+  "name": "dsh-connect-autoclaw",
+  "displayName": "DSH Connect AutoClaw",
+  "version": "0.1.0",
+  "description": "Use the AutoClaw desktop app's already signed-in models from DSH.",
+  "license": "MIT",
+  "author": "cbs48",
+  "type": "module",
+  "homepage": "https://github.com/Dristior/dsh-connect-autoclaw#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dristior/dsh-connect-autoclaw.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Dristior/dsh-connect-autoclaw/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "autoclaw",
+    "zhipu",
+    "glm",
+    "provider"
+  ],
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "main": "lib/index.js",
+  "bin": {
+    "dsh-connect-autoclaw": "lib/bin.js"
+  },
+  "scripts": {
+    "setup": "node scripts/install.mjs"
+  },
+  "exports": {
+    ".": "./lib/index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "scripts",
+    "cordis.patch.yml",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": ">=4.0.1-rc.1 <5.0.0",
+    "@deepseek-ai/dsh-llm": ">=0.1.7-rc.1 <0.3.0-0",
+    "@deepseek-ai/dsh-llm-pi-ai": ">=0.1.7-rc.1 <0.3.0-0",
+    "@earendil-works/pi-ai": ">=0.85.0 <0.88.0 || >=1.0.0-0 <2.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@earendil-works/pi-ai": {
+      "optional": true
+    }
+  }
+}

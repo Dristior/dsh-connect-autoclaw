@@ -1,0 +1,6 @@
+# Register the AutoClaw provider without changing the profile's default model.
+# The plugin reuses the AutoClaw desktop app's sign-in; no separate OAuth flow
+# is started.
+- insert:
+    - id: dsh-connect-autoclaw
+      name: dsh-connect-autoclaw
